@@ -1,0 +1,23 @@
+:root { --bg:#0b1020; --border:#263045; --muted:#9aa4b2; --text:#edf2ff; }
+*{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:#0b1020;color:var(--text)}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.app-card{background:#0f1426cc;border:1px solid var(--border);border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.25);overflow:hidden}
+header{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--border)}
+.muted{color:var(--muted);font-size:13px}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.controls{padding:16px 20px;border-bottom:1px solid var(--border);display:grid;gap:12px;grid-template-columns:1fr auto auto;align-items:center}
+.search{display:flex;align-items:center;gap:8px;background:#0e1427;border:1px solid var(--border);border-radius:10px;padding:10px 12px}
+.search input{background:transparent;border:0;outline:0;color:var(--text);width:100%;font-size:14px}
+.btn{background:#0e1427;border:1px solid var(--border);color:var(--text);padding:10px 14px;border-radius:10px;cursor:pointer}
+.toggle{display:flex;gap:4px;padding:2px;border:1px solid var(--border);border-radius:12px;background:#0e1427}
+.toggle button{padding:8px 12px;border-radius:8px;border:0;background:transparent;color:var(--text);cursor:pointer}
+.toggle .active{background:#17223a;border:1px solid #2a3757}
+.content{padding:12px 20px 20px}
+table{width:100%;border-collapse:collapse} th,td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:left;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.card{background:#0f1528;border:1px solid var(--border);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.badge{font-size:12px;padding:2px 8px;border-radius:999px;border:1px solid var(--border)}
+.badge.in{color:#10b981;border-color:#115e59}.badge.out{color:#f97316;border-color:#7c2d12}
+.pagination{display:flex;gap:8px;align-items:center;justify-content:flex-end;margin-top:12px}
+.pagination .page{min-width:36px;height:36px;border-radius:8px;border:1px solid var(--border);background:#0e1427;color:var(--text)}
+.pagination .page.active{background:#17223a;border-color:#2a3757}
